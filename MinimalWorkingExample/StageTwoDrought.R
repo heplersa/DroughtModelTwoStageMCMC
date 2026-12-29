@@ -70,8 +70,8 @@ D = matrix(0,n,n)
 diag(D)=numnns
 
 
-M.iter = 1000 ## Testing
-M.burn = 500 ## Testing
+M.iter = 20000 ## Testing
+M.burn = 1000 ## Testing
 M.thin = 10 ## Testing
 
 M.out = (M.iter-M.burn)/M.thin
